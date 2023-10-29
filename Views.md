@@ -66,17 +66,17 @@ Para modelar/representar visualmente, tanto o que foi implementado como as ideia
 ## Nível 1
 ### Vista Lógica
 
-![N1-VL](diagramas/nivel1/N1-VL.png)
+![N1-VL](diagramas/nivel1/VL/Nivel1_VL.svg)
 
 ### Vista de Processos
 #### SSD US150
-![N1-VP-US150](diagramas/nivel1/VP_Nivel1_US150.svg)
+![N1-VP-US150](diagramas/nivel1/VP/VP_Nivel1_US150.svg)
 
 #### SSD US160
-![N1-VP-US160](diagramas/nivel1/VP_Nivel1_US160.svg)
+![N1-VP-US160](diagramas/nivel1/VP/VP_Nivel1_US160.svg)
 
 #### SSD US170
-![N1-VP-US170](diagramas/nivel1/VP_Nivel1_US170.svg)
+![N1-VP-US170](diagramas/nivel1/VP/VP_Nivel1_US170.svg)
 
 #### (outros SSD arquiteturalmente relevantes)
 [...]
@@ -84,31 +84,28 @@ Para modelar/representar visualmente, tanto o que foi implementado como as ideia
 ## Nível 2
 ### Vista Lógica
 
-![N2-VL](diagramas/nivel2/N2-VL.png)
+![N2-VL](diagramas/nivel2/VL/Nivel2_VL.svg)
 
 ### Vista de Processos
 #### SSD US150
-![N1-VP-US150](diagramas/nivel2/VP_Nivel2_US150.svg)
+![N1-VP-US150](diagramas/nivel2/VP/VP_Nivel2_US150.svg)
 
 #### SSD US160
-![N1-VP-US160](diagramas/nivel2/VP_Nivel2_US160.svg)
+![N1-VP-US160](diagramas/nivel2/VP/VP_Nivel2_US160.svg)
 
 #### SSD US170
-![N1-VP-US170](diagramas/nivel2/VP_Nivel2_US170.svg)
-
-#### SSD US13 (Porquê esta US?)
-TBD
+![N1-VP-US170](diagramas/nivel2/VP/VP_Nivel2_US170.svg)
 
 #### (outros SSD arquiteturalmente relevantes)
 [...]
 
 ### Vista de Implementação
-![N2-VL](diagramas/nivel2/N2-VI.png)
+![N2-VL](diagramas/nivel2/VI/Nivel2_VI.svg)
 
 ### Vista Física
 
 Uma proposta muito simplificada. 
-![N2-VL](diagramas/nivel2/N2-VF.png)
+![N2-VL](diagramas/nivel2/VF/Nivel2_VF.svg)
 
 De facto, deve-se ter em consideração os requisitos não funcionais ["Physical Contraints"](Background.md#Physical_Constraints).
 
@@ -124,13 +121,13 @@ A alternativa Onion será a adotada.
 
 ### Vista de Processos
 #### SSD US150
-![N1-VP-US150](diagramas/nivel3/VP_Nivel3_US150.svg)
+![N1-VP-US150](diagramas/nivel3/VP/VP_Nivel3_US150.svg)
 
 #### SSD US160
-![N1-VP-US160](diagramas/nivel3/VP_Nivel3_US160.svg)
+![N1-VP-US160](diagramas/nivel3/VP/VP_Nivel3_US160.svg)
 
 #### SSD US170
-![N1-VP-US170](diagramas/nivel3/VP_Nivel3_US170.svg)
+![N1-VP-US170](diagramas/nivel3/VP/VP_Nivel3_US170.svg)
 
 #### SD US01
 TBD
