@@ -32,3 +32,10 @@ Ccomo Gestor de Campus quero editar passagem entre edifícios
 Ccomo Gestor de Campus quero listar passagens entre 2 edifícios
 
 ![Nivel1_VL](VP/VP_Nivel1_US260.svg)
+
+## US270
+### Vista Processos US270
+
+Ccomo Gestor de Campus quero criar elevador em edifício
+
+![Nivel1_VL](VP/VP_Nivel1_US270.svg)
