@@ -87,6 +87,9 @@ Para modelar/representar visualmente, tanto o que foi implementado como as ideia
 #### SSD US220
 ![N1-VP-US220](diagramas/nivel1/VP/VP_Nivel1_US220.svg)
 
+#### SSD US230
+![N1-VP-US230](diagramas/nivel1/VP/VP_Nivel1_US230.svg)
+
 #### SSD US240
 ![N1-VP-US240](diagramas/nivel1/VP/VP_Nivel1_US240.svg)
 
@@ -128,6 +131,9 @@ Para modelar/representar visualmente, tanto o que foi implementado como as ideia
 
 #### SSD US220
 ![N2-VP-US220](diagramas/nivel2/VP/VP_Nivel2_US220.svg)
+
+#### SSD US230
+![N2-VP-US230](diagramas/nivel2/VP/VP_Nivel2_US230.svg)
 
 #### SSD US240
 ![N2-VP-US240](diagramas/nivel2/VP/VP_Nivel2_US240.svg)
@@ -185,6 +191,9 @@ A alternativa Onion será a adotada.
 
 #### SSD US220
 ![N3-VP-US220](diagramas/nivel3/VP/VP_Nivel3_US220.svg)
+
+#### SSD US230
+![N3-VP-US230](diagramas/nivel3/VP/VP_Nivel3_US230.svg)
 
 #### SSD US240
 ![N3-VP-US240](diagramas/nivel3/VP/VP_Nivel3_US240.svg)
