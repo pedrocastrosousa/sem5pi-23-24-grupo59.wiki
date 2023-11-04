@@ -57,19 +57,19 @@
       ><path d="M-7 -7 L19 -7 L19 51 L-7 51 L-7 -7 Z"
       /></clipPath
       ><clipPath clipPathUnits="userSpaceOnUse" id="clipPath18"
-      ><path d="M-7 -7 L285 -7 L285 129 L-7 129 L-7 -7 Z"
+      ><path d="M-7 -7 L286 -7 L286 129 L-7 129 L-7 -7 Z"
       /></clipPath
       ><clipPath clipPathUnits="userSpaceOnUse" id="clipPath19"
-      ><path d="M-7 -7 L-7 129 L285 129 L285 -7 Z"
+      ><path d="M-7 -7 L-7 129 L286 129 L286 -7 Z"
       /></clipPath
       ><clipPath clipPathUnits="userSpaceOnUse" id="clipPath20"
       ><path d="M0 0 L0 18 L23 18 L23 0 Z"
       /></clipPath
       ><clipPath clipPathUnits="userSpaceOnUse" id="clipPath21"
-      ><path d="M-7 -7 L285 -7 L285 61 L-7 61 L-7 -7 Z"
+      ><path d="M-7 -7 L286 -7 L286 61 L-7 61 L-7 -7 Z"
       /></clipPath
       ><clipPath clipPathUnits="userSpaceOnUse" id="clipPath22"
-      ><path d="M0 0 L0 4 L274 4 L274 0 Z"
+      ><path d="M0 0 L0 4 L275 4 L275 0 Z"
       /></clipPath
       ><clipPath clipPathUnits="userSpaceOnUse" id="clipPath23"
       ><path d="M-7 -7 L19 -7 L19 59 L-7 59 L-7 -7 Z"
@@ -353,34 +353,27 @@
     ><g stroke-linecap="butt" font-size="11px" transform="translate(1185,518)" fill-opacity="1" fill="black" text-rendering="geometricPrecision" image-rendering="optimizeQuality" font-family="sans-serif" stroke-linejoin="round" stroke="black" stroke-opacity="1" stroke-miterlimit="0"
     ><rect fill="none" x="0" width="8" height="12" y="0" clip-path="url(#clipPath11)"
     /></g
-    ><g font-size="11px" transform="translate(633,2)" fill-opacity="1" fill="rgb(122,207,245)" text-rendering="geometricPrecision" image-rendering="optimizeQuality" font-family="sans-serif" stroke="rgb(122,207,245)" stroke-opacity="1"
-    ><rect x="0" width="69" height="35" y="0" clip-path="url(#clipPath10)" stroke="none"
-    /></g
-    ><g stroke-linecap="butt" font-size="11px" transform="translate(633,2)" fill-opacity="1" fill="black" text-rendering="geometricPrecision" image-rendering="optimizeQuality" font-family="sans-serif" stroke-linejoin="round" stroke="black" stroke-opacity="1" stroke-miterlimit="0"
-    ><rect fill="none" x="0" width="69" height="35" y="0" clip-path="url(#clipPath10)"
-      /><line clip-path="url(#clipPath10)" fill="none" x1="34" x2="34" y1="35" y2="855" stroke-linejoin="bevel" stroke-dasharray="8,3"
-    /></g
     ><g font-size="11px" transform="translate(1405,584)" fill-opacity="1" fill="rgb(122,207,245)" text-rendering="geometricPrecision" image-rendering="optimizeQuality" font-family="sans-serif" stroke="rgb(122,207,245)" stroke-opacity="1"
     ><rect x="0" width="8" height="12" y="0" clip-path="url(#clipPath11)" stroke="none"
     /></g
     ><g stroke-linecap="butt" font-size="11px" transform="translate(1405,584)" fill-opacity="1" fill="black" text-rendering="geometricPrecision" image-rendering="optimizeQuality" font-family="sans-serif" stroke-linejoin="round" stroke="black" stroke-opacity="1" stroke-miterlimit="0"
     ><rect fill="none" x="0" width="8" height="12" y="0" clip-path="url(#clipPath11)"
     /></g
-    ><g fill-opacity="1" text-rendering="geometricPrecision" stroke="black" stroke-linecap="butt" transform="translate(93,622)" stroke-miterlimit="0" stroke-opacity="1" fill="black" font-weight="bold" font-family="sans-serif" stroke-linejoin="round" font-size="11px" image-rendering="optimizeQuality"
-    ><rect fill="none" x="0" width="274" height="118" y="0" clip-path="url(#clipPath19)"
+    ><g fill-opacity="1" text-rendering="geometricPrecision" stroke="black" stroke-linecap="butt" transform="translate(92,622)" stroke-miterlimit="0" stroke-opacity="1" fill="black" font-weight="bold" font-family="sans-serif" stroke-linejoin="round" font-size="11px" image-rendering="optimizeQuality"
+    ><rect fill="none" x="0" width="275" height="118" y="0" clip-path="url(#clipPath19)"
     /></g
-    ><g font-size="11px" transform="translate(93,622)" fill-opacity="1" fill="white" text-rendering="geometricPrecision" image-rendering="optimizeQuality" font-family="sans-serif" stroke="white" font-weight="bold" stroke-opacity="1"
+    ><g font-size="11px" transform="translate(92,622)" fill-opacity="1" fill="white" text-rendering="geometricPrecision" image-rendering="optimizeQuality" font-family="sans-serif" stroke="white" font-weight="bold" stroke-opacity="1"
     ><path d="M22 0 L22 9 L16 17 L0 17 L0 0 Z" stroke="none" clip-path="url(#clipPath19)"
     /></g
-    ><g fill-opacity="1" text-rendering="geometricPrecision" stroke="black" stroke-linecap="butt" transform="translate(93,622)" stroke-miterlimit="0" stroke-opacity="1" fill="black" font-weight="bold" font-family="sans-serif" stroke-linejoin="round" font-size="11px" image-rendering="optimizeQuality"
+    ><g fill-opacity="1" text-rendering="geometricPrecision" stroke="black" stroke-linecap="butt" transform="translate(92,622)" stroke-miterlimit="0" stroke-opacity="1" fill="black" font-weight="bold" font-family="sans-serif" stroke-linejoin="round" font-size="11px" image-rendering="optimizeQuality"
     ><path fill="none" d="M22 0 L22 9 L16 17 L0 17 L0 0 Z" clip-path="url(#clipPath19)"
     /></g
-    ><g font-size="11px" transform="translate(93,622)" fill-opacity="1" fill="black" text-rendering="geometricPrecision" image-rendering="optimizeQuality" font-family="sans-serif" stroke="black" font-weight="bold" stroke-opacity="1"
+    ><g font-size="11px" transform="translate(92,622)" fill-opacity="1" fill="black" text-rendering="geometricPrecision" image-rendering="optimizeQuality" font-family="sans-serif" stroke="black" font-weight="bold" stroke-opacity="1"
     ><text x="5" xml:space="preserve" y="12" clip-path="url(#clipPath20)" stroke="none"
       >alt</text
     ></g
-    ><g fill-opacity="1" text-rendering="geometricPrecision" stroke="black" stroke-linecap="butt" transform="translate(93,640)" stroke-miterlimit="0" stroke-opacity="1" fill="black" stroke-dasharray="5,2" font-family="sans-serif" stroke-linejoin="bevel" font-size="11px" image-rendering="optimizeQuality"
-    ><line y2="49" fill="none" x1="0" clip-path="url(#clipPath21)" x2="273" y1="49"
+    ><g fill-opacity="1" text-rendering="geometricPrecision" stroke="black" stroke-linecap="butt" transform="translate(92,640)" stroke-miterlimit="0" stroke-opacity="1" fill="black" stroke-dasharray="5,2" font-family="sans-serif" stroke-linejoin="bevel" font-size="11px" image-rendering="optimizeQuality"
+    ><line y2="49" fill="none" x1="0" clip-path="url(#clipPath21)" x2="274" y1="49"
     /></g
     ><g font-size="11px" transform="translate(867,2)" fill-opacity="1" fill="rgb(122,207,245)" text-rendering="geometricPrecision" image-rendering="optimizeQuality" font-family="sans-serif" stroke="rgb(122,207,245)" stroke-opacity="1"
     ><rect x="0" width="106" height="35" y="0" clip-path="url(#clipPath8)" stroke="none"
@@ -426,10 +419,6 @@
     ><g font-size="11px" transform="translate(1540,2)" fill-opacity="1" fill="black" text-rendering="geometricPrecision" image-rendering="optimizeQuality" font-family="sans-serif" stroke="black" stroke-opacity="1"
     ><text x="11" xml:space="preserve" y="12" clip-path="url(#clipPath31)" stroke="none"
       >EdificioPesistence</text
-    ></g
-    ><g font-size="11px" transform="translate(633,2)" fill-opacity="1" fill="black" text-rendering="geometricPrecision" image-rendering="optimizeQuality" font-family="sans-serif" stroke="black" stroke-opacity="1"
-    ><text x="17" xml:space="preserve" y="12" clip-path="url(#clipPath28)" stroke="none"
-      >Lifeline</text
     ></g
     ><g font-size="11px" transform="translate(867,2)" fill-opacity="1" fill="black" text-rendering="geometricPrecision" image-rendering="optimizeQuality" font-family="sans-serif" stroke="black" stroke-opacity="1"
     ><text x="29" xml:space="preserve" y="12" clip-path="url(#clipPath27)" stroke="none"
