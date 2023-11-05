@@ -102,8 +102,14 @@ Para modelar/representar visualmente, tanto o que foi implementado como as ideia
 #### SSD US270
 ![N1-VP-US270](diagramas/nivel1/VP/VP_Nivel1_US270.svg)
 
+#### SSD U350
+![N1-VP-US350](diagramas/nivel1/VP/VP_Nivel1_US350.svg)
+
 #### SSD U370
 ![N1-VP-US370](diagramas/nivel1/VP/VP_Nivel1_US370.svg)
+
+#### SSD U380
+![N1-VP-US380](diagramas/nivel1/VP/VP_Nivel1_US380.svg)
 
 #### (outros SSD arquiteturalmente relevantes)
 [...]
@@ -147,8 +153,14 @@ Para modelar/representar visualmente, tanto o que foi implementado como as ideia
 #### SSD US270
 ![N2-VP-US270](diagramas/nivel2/VP/VP_Nivel2_US270.svg)
 
+#### SSD U350
+![N2-VP-US350](diagramas/nivel2/VP/VP_Nivel2_US350.svg)
+
 #### SSD U370
 ![N2-VP-US370](diagramas/nivel2/VP/VP_Nivel2_US370.svg)
+
+#### SSD U380
+![N2-VP-US380](diagramas/nivel2/VP/VP_Nivel2_US380.svg)
 
 #### (outros SSD arquiteturalmente relevantes)
 [...]
@@ -207,8 +219,14 @@ A alternativa Onion será a adotada.
 #### SSD US270
 ![N3-VP-US270](diagramas/nivel3/VP/VP_Nivel3_US270.svg)
 
+#### SSD U350
+![N3-VP-US350](diagramas/nivel3/VP/VP_Nivel3_US350.svg)
+
 #### SSD U370
 ![N3-VP-US370](diagramas/nivel3/VP/VP_Nivel3_US370.svg)
+
+#### SSD U380
+![N3-VP-US380](diagramas/nivel3/VP/VP_Nivel3_US380.svg)
 
 #### SD US01
 TBD
