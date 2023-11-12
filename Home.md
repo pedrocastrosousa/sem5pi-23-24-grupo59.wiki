@@ -5,7 +5,7 @@ Esta wiki é o Software Architecture Document (SAD)/Documento de Arquitetura de 
 Este DAS é constituído por:
 
 - [Documentation Roadmap and Overview](RoadmapOverview.md)
-- [Views](./Views.md)
+- [Views](https://github.com/pedrocastrosousa/sem5pi-23-24-grupo59/wiki/Views)
 - [Mapping Between Views](Mapping.md)
 - [Glossary and Acronyms](Gloassary&Acronyms.md)
 
