@@ -1,3 +1,4 @@
+
 - [Mapping between Views](#mapping-between-views)
 	- [Nível 1](#nível-1)
 		- [Vista Lógica - Vista de Implementação](#vista-lógica---vista-de-implementação)
@@ -22,9 +23,11 @@
 
 
 ## Nível 1
-### Vista Lógica - Vista de Implementação
+### Vista Lógica 
 
 ![Nivel1_VL](diagramas/nivel1/Nivel1_VL.svg)
+
+### Vista de Implementação
 
 ### Vista de Implementação - Vista Física
 

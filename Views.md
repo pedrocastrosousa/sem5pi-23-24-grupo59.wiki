@@ -1,4 +1,4 @@
-	## Contents
+## Contents
 - [Views](#views)
 	- [Introduction](#introduction)
 	- [Nível 1](#nível-1)
@@ -103,13 +103,13 @@ Para modelar/representar visualmente, tanto o que foi implementado como as ideia
 ![N1-VP-US270](diagramas/nivel1/VP/VP_Nivel1_US270.svg)
 
 #### SSD US280
-![N1-VP-US270](diagramas/nivel1/VP/VP_Nivel1_US270.svg)
+![N1-VP-US270](diagramas/nivel1/VP/VP_Nivel1_US280.svg)
 
 #### SSD US290
-![N1-VP-US270](diagramas/nivel1/VP/VP_Nivel1_US270.svg)
+![N1-VP-US270](diagramas/nivel1/VP/VP_Nivel1_US290.svg)
 
 #### SSD US310
-![N1-VP-US270](diagramas/nivel1/VP/VP_Nivel1_US270.svg)
+![N1-VP-US270](diagramas/nivel1/VP/VP_Nivel1_US310.svg)
 
 #### SSD U350
 ![N1-VP-US350](diagramas/nivel1/VP/VP_Nivel1_US350.svg)
@@ -162,6 +162,15 @@ Para modelar/representar visualmente, tanto o que foi implementado como as ideia
 #### SSD US270
 ![N2-VP-US270](diagramas/nivel2/VP/VP_Nivel2_US270.svg)
 
+#### SSD US280
+![N2-VP-US270](diagramas/nivel2/VP/VP_Nivel2_US280.svg)
+
+#### SSD US290
+![N2-VP-US270](diagramas/nivel2/VP/VP_Nivel2_US290.svg)
+
+#### SSD US310
+![N2-VP-US270](diagramas/nivel2/VP/VP_Nivel2_US310.svg)
+
 #### SSD U350
 ![N2-VP-US350](diagramas/nivel2/VP/VP_Nivel2_US350.svg)
 
@@ -186,13 +195,13 @@ De facto, deve-se ter em consideração os requisitos não funcionais ["Physical
 
 ## Nível 3 (MDR)
 ### Vista Lógica
-Alternativa baseada numa arquitetura por camadas sobrepostas:
-![N3-VL-MDR-alt1](diagramas/nivel3/MDR/N3-VL-MDR-alt1.png)
 
 Alternativa baseada numa arquitetura por camadas concêntricas (Onion):
-![N3-VL-MDR-alt2](diagramas/nivel3/MDR/N3-VL-MDR-alt2.png)
+![N3-VL](diagramas/nivel3/VL/Nivel3_VL.svg)
 
-A alternativa Onion será a adotada.
+### Vista de Implementação
+
+![N3-VI](diagramas/nivel3/VI/Nivel3_VI.svg)
 
 ### Vista de Processos
 #### SSD US150
@@ -228,6 +237,15 @@ A alternativa Onion será a adotada.
 #### SSD US270
 ![N3-VP-US270](diagramas/nivel3/VP/VP_Nivel3_US270.svg)
 
+#### SSD US280
+![N3-VP-US270](diagramas/nivel3/VP/VP_Nivel3_US280.svg)
+
+#### SSD US290
+![N3-VP-US270](diagramas/nivel3/VP/VP_Nivel3_US290.svg)
+
+#### SSD US310
+![N3-VP-US270](diagramas/nivel3/VP/VP_Nivel3_US310.svg)
+
 #### SSD U350
 ![N3-VP-US350](diagramas/nivel3/VP/VP_Nivel3_US350.svg)
 
@@ -236,59 +254,3 @@ A alternativa Onion será a adotada.
 
 #### SSD U380
 ![N3-VP-US380](diagramas/nivel3/VP/VP_Nivel3_US380.svg)
-
-#### SD US01
-TBD
-
-#### (outros SSD arquiteturalmente relevantes)
-[...]
-
-### Vista de Implementação
-![N3-VI-MDR-alt2](diagramas/nivel3/MDR/N3-VI-MDR-alt2.png)
-
-Alguns detalhes mais (se existissem pais do que 4 níveis, podia ser considerado nível 4):
-
-![N3.1-VI-MDR-alt2](diagramas/nivel3/MDR/N3.1-VI-MDR-alt2.png)
-
-### Vista Física
-
-Por agora, não existe necessidade de ser representada.
-
-## Nível 3 (UI)
-### Vista Lógica
-TBD
-
-### Vista de Processos
-TBD
-
-### Vista de Implementação
-TBD
-
-### Vista Física
-TBD
-
-## Nível 3 (MDV)
-### Vista Lógica
-TBD
-
-### Vista de Processos
-TBD
-
-### Vista de Implementação
-TBD
-
-### Vista Física
-TBD
-
-## Nível 3 (Planeamento)
-### Vista Lógica
-TBD
-
-### Vista de Processos
-TBD
-
-### Vista de Implementação
-TBD
-
-### Vista Física
-TBD
