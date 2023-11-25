@@ -1,0 +1,14 @@
+@startuml
+
+participant UI as UI
+participant Gestao as G
+autonumber
+
+[o-> UI : dados introduzidos
+activate UI
+UI -> G : POST(json)
+activate G
+return 201-created
+UI -->o[ :201-created
+deactivate UI
+@enduml

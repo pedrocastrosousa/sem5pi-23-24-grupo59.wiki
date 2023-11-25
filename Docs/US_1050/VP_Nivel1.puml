@@ -1,0 +1,10 @@
+@startuml
+actor GestorCampus as GC
+participant RobDroneGo as RDG
+
+autonumber
+
+GC -> RDG : Criar edificio
+activate RDG
+return OK
+@enduml
