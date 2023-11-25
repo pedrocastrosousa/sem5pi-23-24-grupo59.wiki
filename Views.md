@@ -120,8 +120,14 @@ Para modelar/representar visualmente, tanto o que foi implementado como as ideia
 #### SSD U380
 ![N1-VP-US380](diagramas/nivel1/VP/VP_Nivel1_US380.svg)
 
-#### SSD U1050
+#### SSD U1060
 ![N1-VP-US1050](Docs/US_1050/VP_Nivel1.svg)
+
+#### SSD U1070
+![N1-VP-US1050](Docs/US_1060/VP_Nivel1.svg)
+
+#### SSD U1050
+![N1-VP-US1050](Docs/US_1070/VP_Nivel1.svg)
 
 #### (outros SSD arquiteturalmente relevantes)
 [...]
@@ -185,6 +191,12 @@ Para modelar/representar visualmente, tanto o que foi implementado como as ideia
 
 #### SSD U1050
 ![N1-VP-US1050](Docs/US_1050/VP_Nivel2.svg)
+
+#### SSD U1060
+![N1-VP-US1050](Docs/US_1060/VP_Nivel2.svg)
+
+#### SSD U1070
+![N1-VP-US1050](Docs/US_1070/VP_Nivel2.svg)
 
 #### (outros SSD arquiteturalmente relevantes)
 [...]
@@ -263,3 +275,9 @@ Alternativa baseada numa arquitetura por camadas concêntricas (Onion):
 
 #### SSD U1050
 ![N1-VP-US1050](Docs/US_1050/VP_Nivel3.svg)
+
+#### SSD U1060
+![N1-VP-US1050](Docs/US_1060/VP_Nivel3.svg)
+
+#### SSD U1070
+![N1-VP-US1050](Docs/US_1070/VP_Nivel3.svg)

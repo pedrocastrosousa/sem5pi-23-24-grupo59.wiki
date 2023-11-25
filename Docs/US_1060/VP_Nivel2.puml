@@ -1,0 +1,14 @@
+@startuml
+
+participant UI as UI
+participant Gestao as G
+autonumber
+
+[o-> UI : listar edificios
+activate UI
+UI -> G : GET()
+activate G
+return 200-OK
+UI -->o[ :200-OK
+deactivate UI
+@enduml
