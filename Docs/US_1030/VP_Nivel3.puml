@@ -1,0 +1,23 @@
+@startuml
+
+participant Component as C
+participant Service as S
+
+participant Gestao as G
+participant Model as TR
+
+autonumber
+
+[o-> C : listar robots
+activate C
+C -> S : getAllEdificios()
+activate S
+S -> TR** : create()
+S ->o]: GET()
+S <--: 200-OK
+return 200-OK
+C -->o[ :200-OK
+
+
+
+@enduml

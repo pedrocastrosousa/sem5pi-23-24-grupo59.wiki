@@ -1,0 +1,10 @@
+@startuml
+actor GestorFrota as GF
+participant RobDroneGo as RDG
+
+autonumber
+
+GF -> RDG : Listar robots
+activate RDG
+return OK
+@enduml
