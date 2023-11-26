@@ -1,0 +1,10 @@
+@startuml
+actor GestorFrota as GF
+participant RobDroneGo as RDG
+
+autonumber
+
+GF -> RDG : Criar tipo de robot
+activate RDG
+return OK
+@enduml

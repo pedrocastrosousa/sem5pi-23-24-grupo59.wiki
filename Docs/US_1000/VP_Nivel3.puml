@@ -1,0 +1,23 @@
+@startuml
+
+participant Component as C
+participant Service as S
+
+participant Gestao as G
+participant Model as TR
+
+autonumber
+
+[o-> C : dados introduzidos
+activate C
+C -> S : createTipoRobot()
+activate S
+S -> TR** : create()
+S ->o]: POST(json)
+S <--: 201-created
+return :201-created
+C -->o[ :201-created
+
+
+
+@enduml
