@@ -68,6 +68,10 @@ Para modelar/representar visualmente, tanto o que foi implementado como as ideia
 
 ![N1-VL](diagramas/nivel1/VL/Nivel1_VL.svg)
 
+### Vista Lógica SPRINT-B
+
+![N1-VL](diagramas/nivel1/VL/Nível1_VL_SPRINTB.svg)
+
 ### Vista de Processos
 #### SSD US150
 ![N1-VP-US150](diagramas/nivel1/VP/VP_Nivel1_US150.svg)
@@ -140,8 +144,13 @@ Para modelar/representar visualmente, tanto o que foi implementado como as ideia
 
 ## Nível 2
 ### Vista Lógica
-
 ![N2-VL](diagramas/nivel2/VL/Nivel2_VL.svg)
+
+### Vista Lógica SPRINT-B
+![N2-VL](diagramas/nivel2/VL/NIvel2_VL_SPRINTB.svg)
+
+### Mapeamento da Vista Lógica e da Vista de Implementação
+![N2-VL](diagramas/nivel2/Complementar/Nivel2-VL-VI-Mapeamento.svg)
 
 ### Vista de Processos
 #### SSD US150
@@ -216,22 +225,31 @@ Para modelar/representar visualmente, tanto o que foi implementado como as ideia
 ### Vista de Implementação
 ![N2-VL](diagramas/nivel2/VI/Nivel2_VI.svg)
 
+### Vista de Implementação SPRINT-B
+![N2-VL](diagramas/nivel2/VI/Nivel2_VI_SPRINTB.svg)
+
 ### Vista Física
+![N2-VF](diagramas/nivel2/VF/Nivel2_VF.svg)
 
-Uma proposta muito simplificada. 
-![N2-VL](diagramas/nivel2/VF/Nivel2_VF.svg)
+### Vista Física SPRINT-B
+![N2-VF](diagramas/nivel2/VF/Nivel2_VF_SPRINTB.svg)
 
-De facto, deve-se ter em consideração os requisitos não funcionais ["Physical Contraints"](Background.md#Physical_Constraints).
 
 ## Nível 3 (MDR)
 ### Vista Lógica
 
 Alternativa baseada numa arquitetura por camadas concêntricas (Onion):
+
 ![N3-VL](diagramas/nivel3/VL/Nivel3_VL.svg)
 
-### Vista de Implementação
+### Vista Lógica SPRINT-B
+![N3-VL-SPRINTB](diagramas/nivel3/VL/Nivel3_VL_SPRINTB.svg)
 
+### Vista de Implementação
 ![N3-VI](diagramas/nivel3/VI/Nivel3_VI.svg)
+
+### Vista de Implementação SPRINT-B
+![N3-VI](diagramas/nivel3/VI/NIvel3_VI_SPRINTB.svg)
 
 ### Vista de Processos
 #### SSD US150

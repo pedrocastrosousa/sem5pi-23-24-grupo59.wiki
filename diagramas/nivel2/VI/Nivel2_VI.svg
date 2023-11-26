@@ -82,8 +82,8 @@
     ><path fill="none" d="M0 20 L151 20 L151 99 L0 99 L0 0 L30 0 L30 20" clip-path="url(#clipPath3)"
     /></g
     ><g font-size="11px" transform="translate(27,62)" fill-opacity="1" fill="black" text-rendering="geometricPrecision" image-rendering="optimizeQuality" font-family="sans-serif" stroke="black" stroke-opacity="1"
-    ><text x="70" xml:space="preserve" y="12" clip-path="url(#clipPath4)" stroke="none"
-      >UI</text
+    ><text x="33" xml:space="preserve" y="12" clip-path="url(#clipPath4)" stroke="none"
+      >Visualização (UI)</text
     ></g
     ><g font-size="11px" transform="translate(353,42)" fill-opacity="1" fill="rgb(122,207,245)" text-rendering="geometricPrecision" image-rendering="optimizeQuality" font-family="sans-serif" stroke="rgb(122,207,245)" stroke-opacity="1"
     ><rect x="0" width="30" height="20" y="0" clip-path="url(#clipPath3)" stroke="none"
@@ -153,7 +153,7 @@
     /></g
     ><g font-size="8px" fill-opacity="1" fill="rgb(120,120,120)" text-rendering="geometricPrecision" image-rendering="optimizeQuality" stroke="rgb(120,120,120)" stroke-opacity="1"
     ><text x="0" xml:space="preserve" y="10" stroke="none"
-      >Visual Paradigm Standard(Diogo Araujo(Instituto Superior de Engenharia do Porto))</text
+      >ARQSI_G59_23-24</text
     ></g
   ></g
 ></svg
