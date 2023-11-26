@@ -124,19 +124,19 @@ Para modelar/representar visualmente, tanto o que foi implementado como as ideia
 #### SSD U380
 ![N1-VP-US380](diagramas/nivel1/VP/VP_Nivel1_US380.svg)
 
-#### SSD U1050
+#### SSD US1050
 ![N1-VP-US1050](Docs/US_1050/VP_Nivel1.svg)
 
-#### SSD U1060
+#### SSD US1060
 ![N1-VP-US1060](Docs/US_1060/VP_Nivel1.svg)
 
-#### SSD U1070
+#### SSD US1070
 ![N1-VP-US1070](Docs/US_1070/VP_Nivel1.svg)
 
-#### SSD U1000
+#### SSD US1000
 ![N1-VP-US1000](Docs/US_1000/VP_Nivel1.svg)
 
-#### SSD U1030
+#### SSD US1030
 ![N1-VP-US1030](Docs/US_1030/VP_Nivel1.svg)
 
 #### (outros SSD arquiteturalmente relevantes)
@@ -148,9 +148,6 @@ Para modelar/representar visualmente, tanto o que foi implementado como as ideia
 
 ### Vista Lógica SPRINT-B
 ![N2-VL](diagramas/nivel2/VL/NIvel2_VL_SPRINTB.svg)
-
-### Mapeamento da Vista Lógica e da Vista de Implementação
-![N2-VL](diagramas/nivel2/Complementar/Nivel2-VL-VI-Mapeamento.svg)
 
 ### Vista de Processos
 #### SSD US150
@@ -204,20 +201,38 @@ Para modelar/representar visualmente, tanto o que foi implementado como as ideia
 #### SSD U380
 ![N2-VP-US380](diagramas/nivel2/VP/VP_Nivel2_US380.svg)
 
-#### SSD U1050
+#### SSD US1050
 ![N2-VP-US1050](Docs/US_1050/VP_Nivel2.svg)
 
-#### SSD U1060
+#### SSD US1060
 ![N2-VP-US1060](Docs/US_1060/VP_Nivel2.svg)
 
-#### SSD U1070
+#### SSD US1070
 ![N2-VP-US1070](Docs/US_1070/VP_Nivel2.svg)
 
-#### SSD U1000
+#### SSD US1000
 ![N2-VP-US1000](Docs/US_1000/VP_Nivel2.svg)
 
-#### SSD U1030
+#### SSD US1030
 ![N2-VP-US1030](Docs/US_1030/VP_Nivel2.svg)
+
+#### SSD 1020
+![N2-VP-US1020](diagramas/nivel2/VP/US1020_VP_N2_SPRINTB.svg)
+
+#### SSD 1080
+![N2-VP-US1020](diagramas/nivel2/VP/US1080_VP_N2_SPRINTB.svg)
+
+#### SSD 1090
+![N2-VP-US1020](diagramas/nivel2/VP/US1090_VP_N2_SPRINTB.svg)
+
+#### SSD 1170
+![N2-VP-US1020](diagramas/nivel2/VP/US1170_VP_N2_SPRINTB.svg)
+
+#### SSD 1180
+![N2-VP-US1020](diagramas/nivel2/VP/US1180_VP_N2_SPRINTB.svg)
+
+#### SSD 1190
+![N2-VP-US1020](diagramas/nivel2/VP/US1190_VP_N2_SPRINTB.svg)
 
 #### (outros SSD arquiteturalmente relevantes)
 [...]
@@ -234,6 +249,8 @@ Para modelar/representar visualmente, tanto o que foi implementado como as ideia
 ### Vista Física SPRINT-B
 ![N2-VF](diagramas/nivel2/VF/Nivel2_VF_SPRINTB.svg)
 
+### Mapeamento da Vista Lógica e da Vista de Implementação
+![N2-VL](diagramas/nivel2/Complementar/Nivel2-VL-VI-Mapeamento.svg)
 
 ## Nível 3 (MDR)
 ### Vista Lógica
@@ -303,17 +320,33 @@ Alternativa baseada numa arquitetura por camadas concêntricas (Onion):
 #### SSD U380
 ![N3-VP-US380](diagramas/nivel3/VP/VP_Nivel3_US380.svg)
 
-#### SSD U1050
-![N3-VP-US1050](Docs/US_1050/VP_Nivel3.svg)
-
-#### SSD U1060
-![N3-VP-US1060](Docs/US_1060/VP_Nivel3.svg)
-
-#### SSD U1070
-![N3-VP-US1070](Docs/US_1070/VP_Nivel3.svg)
-
-#### SSD U1000
+#### SSD US1000
 ![N3-VP-US1000](Docs/US_1000/VP_Nivel3.svg)
 
-#### SSD U1030
+#### SSD US1020
+![N3-VP-US1020](diagramas/nivel3/VP/US_1020.svg)
+
+#### SSD US1030
 ![N3-VP-US1030](Docs/US_1030/VP_Nivel3.svg)
+
+#### SSD US1050
+![N3-VP-US1050](Docs/US_1050/VP_Nivel3.svg)
+
+#### SSD US1060
+![N3-VP-US1060](Docs/US_1060/VP_Nivel3.svg)
+
+#### SSD US1070
+![N3-VP-US1070](Docs/US_1070/VP_Nivel3.svg)
+
+#### SSD US1090
+![N3-VP-US1090](diagramas/nivel3/VP/US_1090.svg)
+
+#### SSD US1170
+![N3-VP-US1170](diagramas/nivel3/VP/US_1170.svg)
+
+#### SSD US1180
+![N3-VP-US1180](diagramas/nivel3/VP/US_1180.svg)
+
+#### SSD US1190
+![N3-VP-US1190](diagramas/nivel3/VP/US_1190.svg)
+
