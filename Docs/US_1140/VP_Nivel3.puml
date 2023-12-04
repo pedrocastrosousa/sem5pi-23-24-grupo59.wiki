@@ -1,0 +1,25 @@
+@startuml
+
+participant Component as C
+participant Service as S
+
+participant Model as TR
+participant Gestao as G
+
+autonumber
+
+[o-> C : dados introduzidos
+activate C
+C -> S : getAllElevadores()
+activate S
+S -> TR** : create()
+S -> G: GET()
+activate G
+S <-- G: 201-OK
+deactivate G
+return :201-OK
+C -->o[ :201-OK
+
+
+
+@enduml

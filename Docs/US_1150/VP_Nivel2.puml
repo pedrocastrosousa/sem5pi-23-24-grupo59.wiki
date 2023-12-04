@@ -1,0 +1,14 @@
+@startuml
+
+participant Visualização_UI as UI
+participant Gestao as G
+autonumber
+
+[o-> UI : dados atualizados introduzidos
+activate UI
+UI -> G : PUT(json_elevador_editado)
+activate G
+return 200-OK
+UI -->o[ :200-OK
+deactivate UI
+@enduml

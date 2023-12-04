@@ -1,0 +1,10 @@
+@startuml
+actor GestorCampus as GC
+participant RobDroneGo as RDG
+
+autonumber
+
+GC -> RDG : Editar elevador
+activate RDG
+return OK
+@enduml

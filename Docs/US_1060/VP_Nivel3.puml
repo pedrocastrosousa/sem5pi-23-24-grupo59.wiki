@@ -3,7 +3,7 @@
 participant Component as C
 participant Service as S
 
-participant Gestao as G
+
 participant Model as TR
 
 autonumber

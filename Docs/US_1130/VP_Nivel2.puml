@@ -1,0 +1,14 @@
+@startuml
+
+participant Visualização_UI as UI
+participant Gestao as G
+autonumber
+
+[o-> UI : dados introduzidos para \n a criação de um elevador
+activate UI
+UI -> G : POST(json_elevador)
+activate G
+return 201-created
+UI -->o[ :201-created
+deactivate UI
+@enduml

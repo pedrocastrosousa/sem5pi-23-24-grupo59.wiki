@@ -1,0 +1,25 @@
+@startuml
+
+participant Component as C
+participant Service as S
+
+participant Model as TR
+participant Gestao as G
+
+autonumber
+
+[o-> C : dados introduzidos
+activate C
+C -> S : createElvador()
+activate S
+S -> TR** : create()
+S -> G: POST(json_novo_elevador)
+activate G
+S <-- G: 201-created
+deactivate G
+return :201-created
+C -->o[ :201-created
+
+
+
+@enduml
