@@ -1,0 +1,21 @@
+@startuml
+
+participant Component as C
+participant Service as S
+
+participant Model as TR
+
+
+
+[o-> C : logIn()
+activate C
+C -> S : getUserRoleByEmail()
+activate S
+S ->o]: getUserRoleByEmail()
+S <--: role
+return role
+C -->o[ : userMenu
+
+
+
+@enduml
