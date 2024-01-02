@@ -53,3 +53,19 @@ Como Gestor de Campus quero criar elevador em edifício
 Como Gestor de Campus quero criar sala de piso de edifício
 
 ![Nivel3_VL](VP/VP_Nivel3_US310.svg)
+
+
+## US470
+### Vista Processos US470
+
+Como Gestor de Tarefas quero Aceitar/recusar tarefas
+
+![Nivel3_VL](VP/VP_Nivel3_US470.svg)
+
+## US480
+### Vista Processos US480
+
+Como Gestor de Tarefas quero listar tarefas pendentes
+
+![Nivel3_VL](VP/VP_Nivel3_US480.svg)
+
