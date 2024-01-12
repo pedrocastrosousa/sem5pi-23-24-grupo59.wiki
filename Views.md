@@ -350,3 +350,5 @@ Alternativa baseada numa arquitetura por camadas concêntricas (Onion):
 #### SSD US1190
 ![N3-VP-US1190](diagramas/nivel3/VP/US_1190.svg)
 
+#### SSD US460
+![N3-VP](Docs/US_460/VP_Nivel3.svg)
